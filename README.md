@@ -1,2 +1,2 @@
-Mini Project: Pooja's Mini Store (SureTrust G29 FSD)
+# Mini Project: Pooja's Mini Store (SureTrust G29 FSD)
 
