@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@layer base {
+  body {
+    
+    background-color: #ddeee5;  
+    color: #111827;
+     
+  }
+
+  .dark body {
+    background-color: #111827; 
+    color: #c4cfe7;
+  }
+
+  header {
+    background-color: #263a02; 
+    color: #FFFFFF;
+  }
+
+  .dark header {
+    background-color: #BDB76B; 
+    color: #111827;
+  }
+
+   
+  .add-to-cart-btn {
+    background-color: #326432;  
+    color: white;
+  }
+  .add-to-cart-btn:hover {
+    background-color: #87cd0d;  
+  }
+ 
+  .dark .add-to-cart-btn {
+    background-color: #e7e18c;  
+    color: #111827;  
+  }
+  .dark .add-to-cart-btn:hover {
+    background-color: #207720;  
+  }
+}
